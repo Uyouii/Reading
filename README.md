@@ -2,7 +2,7 @@
 
 # Reading
 
-> 共 **286** 篇文档 · **17** 个子目录
+> 共 **288** 篇文档 · **17** 个子目录
 > 展示两层条目，点击目录可继续浏览。
 
 ## 阅读目录
@@ -37,8 +37,8 @@
 - 📁 **[图形学](./%E5%9B%BE%E5%BD%A2%E5%AD%A6/README.md)** · 8 篇
   - 📁 **[Fundamental of Gomputer Graphics](./%E5%9B%BE%E5%BD%A2%E5%AD%A6/Fundamental%20of%20Gomputer%20Graphics/README.md)** · 5 篇
   - 📁 **[Real Time Rendering](./%E5%9B%BE%E5%BD%A2%E5%AD%A6/Real%20Time%20Rendering/README.md)** · 3 篇
-- 📁 **[大模型](./%E5%A4%A7%E6%A8%A1%E5%9E%8B/README.md)** · 21 篇
-  - 📁 **[Agents](./%E5%A4%A7%E6%A8%A1%E5%9E%8B/Agents/README.md)** · 12 篇
+- 📁 **[大模型](./%E5%A4%A7%E6%A8%A1%E5%9E%8B/README.md)** · 23 篇
+  - 📁 **[Agents](./%E5%A4%A7%E6%A8%A1%E5%9E%8B/Agents/README.md)** · 14 篇
   - 📁 **[blogs](./%E5%A4%A7%E6%A8%A1%E5%9E%8B/blogs/README.md)** · 1 篇
   - 📁 **[Hermes Agent](./%E5%A4%A7%E6%A8%A1%E5%9E%8B/Hermes%20Agent/README.md)** · 7 篇
   - 📄 [roadmap](./%E5%A4%A7%E6%A8%A1%E5%9E%8B/roadmap.md)

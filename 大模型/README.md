@@ -4,12 +4,13 @@
 
 [🏠 首页](../README.md) · [↩ 返回上级](../README.md)
 
-> 共 **21** 篇文档 · **3** 个子目录
+> 共 **23** 篇文档 · **3** 个子目录
 > 展示两层条目，点击目录可继续浏览。
 
 ## 阅读目录
 
-- 📁 **[Agents](./Agents/README.md)** · 12 篇
+- 📁 **[Agents](./Agents/README.md)** · 14 篇
+  - 📁 **[How Much Should an Agent Remember](./Agents/How%20Much%20Should%20an%20Agent%20Remember/README.md)** · 2 篇
   - 📄 [Agents 调研](./Agents/Agents%20%E8%B0%83%E7%A0%94.md)
   - 📄 [Codex Memory 设计与实现](./Agents/Codex%20Memory%20%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0.md)
   - 📄 [Codex 设计与实现](./Agents/Codex%20%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0.md)

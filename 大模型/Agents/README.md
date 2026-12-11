@@ -4,11 +4,14 @@
 
 [🏠 首页](../../README.md) · [↩ 返回上级](../README.md)
 
-> 共 **12** 篇文档 · **0** 个子目录
+> 共 **14** 篇文档 · **1** 个子目录
 > 展示两层条目，点击目录可继续浏览。
 
 ## 阅读目录
 
+- 📁 **[How Much Should an Agent Remember](./How%20Much%20Should%20an%20Agent%20Remember/README.md)** · 2 篇
+  - 📄 [中文译文](./How%20Much%20Should%20an%20Agent%20Remember/%E4%B8%AD%E6%96%87%E8%AF%91%E6%96%87.md)
+  - 📄 [英文原文](./How%20Much%20Should%20an%20Agent%20Remember/%E8%8B%B1%E6%96%87%E5%8E%9F%E6%96%87.md)
 - 📄 [Agents 调研](./Agents%20%E8%B0%83%E7%A0%94.md)
 - 📄 [Codex Memory 设计与实现](./Codex%20Memory%20%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0.md)
 - 📄 [Codex 设计与实现](./Codex%20%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0.md)
