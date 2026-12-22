@@ -134,6 +134,14 @@ def render_readme(directory: Directory, root: Path) -> str:
         home = quote((Path(*parents) / find_readme(root).name).as_posix())
         parent = quote(f"../{find_readme(directory.path.parent).name}")
         lines.extend([f"[🏠 首页]({home}) · [↩ 返回上级]({parent})", ""])
+    else:
+        report = root / "微信读书已读完书单.md"
+        if (
+            report in directory.documents
+            and "## 年度统计" in report.read_text(encoding="utf-8", errors="replace").splitlines()
+        ):
+            destination = f"./{quote(report.name)}#{quote('年度统计')}"
+            lines.extend([f"[微信读书年度统计]({destination})", ""])
     lines.extend([
         f"> 共 **{directory.document_count}** 篇文档 · **{len(directory.children)}** 个子目录",
         "> 展示两层条目，点击目录可继续浏览。",
