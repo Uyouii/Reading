@@ -2,7 +2,7 @@
 
 # Reading
 
-> 共 **288** 篇文档 · **17** 个子目录
+> 共 **289** 篇文档 · **17** 个子目录
 > 展示两层条目，点击目录可继续浏览。
 
 ## 阅读目录
@@ -134,3 +134,4 @@
   - 📄 [Head First设计模式(第二版)](./%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/Head%20First%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%28%E7%AC%AC%E4%BA%8C%E7%89%88%29.md)
 - 📁 **[设计](./%E8%AE%BE%E8%AE%A1/README.md)** · 2 篇
   - 📁 **[TCMalloc](./%E8%AE%BE%E8%AE%A1/TCMalloc/README.md)** · 2 篇
+- 📄 [微信读书已读完书单](./%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E5%B7%B2%E8%AF%BB%E5%AE%8C%E4%B9%A6%E5%8D%95.md)
