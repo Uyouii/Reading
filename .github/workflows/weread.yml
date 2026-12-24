@@ -1,0 +1,50 @@
+name: 更新微信读书统计
+
+on:
+  schedule:
+    - cron: '15 18 * * *' # 北京时间次日 02:15
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weread-report
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'Uyouii/Reading' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            tools
+            images/weread
+
+      - name: 安装绘图依赖和中文字体
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fonts-wqy-zenhei
+          python3 -m venv "$RUNNER_TEMP/weread"
+          "$RUNNER_TEMP/weread/bin/python" -m pip install --only-binary=:all: matplotlib==3.11.2
+
+      - name: 更新书单和图表
+        env:
+          WEREAD_API_KEY: ${{ secrets.WEREAD_API_KEY }}
+          MPLBACKEND: Agg
+        run: '"$RUNNER_TEMP/weread/bin/python" tools/export_weread_finished_books.py --only-if-changed'
+
+      - name: 有变化时提交并推送
+        run: |
+          git add -- 微信读书已读完书单.md images/weread/annual-summary.svg images/weread/monthly-reading.svg
+          if git diff --cached --quiet; then
+            echo "阅读统计没有变化，跳过提交。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update WeRead statistics"
+          git push origin HEAD:master

@@ -217,23 +217,48 @@ def write_text(output: Path, content: str) -> None:
             draft.unlink(missing_ok=True)
 
 
-def write_charts(output: Path, charts: dict[str, str]) -> dict[str, str]:
+def save_report(
+    output: Path, books: list[tuple[str, str, int]], overall: dict, annual: dict[int, dict],
+    charts: dict[str, str], only_if_changed: bool,
+) -> None:
     directory = output.parent / (
         Path("images/weread") if output.resolve() == DEFAULT_OUTPUT else Path(f"{output.stem}-assets")
     )
     filenames = {"annual": "annual-summary.svg", "monthly": "monthly-reading.svg"}
-    links = {}
-    for name, svg in charts.items():
-        path = directory / filenames[name]
-        write_text(path, svg)
-        links[name] = "./" + quote(path.relative_to(output.parent).as_posix())
-    return links
+    paths = {name: directory / filenames[name] for name in charts}
+    links = {
+        name: "./" + quote(path.relative_to(output.parent).as_posix())
+        for name, path in paths.items()
+    }
+    report = render_markdown(books, overall, annual, links)
+    if only_if_changed and output.is_file():
+        previous = output.read_text(encoding="utf-8")
+        date_line = re.compile(r"^更新于 \d{4}-\d{2}-\d{2}$", re.MULTILINE)
+        if date_line.sub("", report) == date_line.sub("", previous) and all(
+            same_chart_labels(path, charts[name]) for name, path in paths.items()
+        ):
+            print("阅读统计没有变化。")
+            return
+
+    for name, path in paths.items():
+        write_text(path, charts[name])
+    write_text(output, report)
+
+
+def same_chart_labels(path: Path, svg: str) -> bool:
+    # Matplotlib 在 SVG 注释中保留刻度、标题和柱形数值。跨平台字体会改变字形路径。
+    if not path.is_file():
+        return False
+    label = re.compile(r"<!-- (.*?) -->")
+    labels = label.findall(svg)
+    return bool(labels) and labels == label.findall(path.read_text(encoding="utf-8"))
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="Markdown 输出路径")
     parser.add_argument("--no-charts", action="store_true", help="仅输出文字和表格，无需 Matplotlib")
+    parser.add_argument("--only-if-changed", action="store_true", help="阅读数据有变化时才更新文件和日期")
     args = parser.parse_args()
 
     if not args.no_charts:
@@ -251,8 +276,18 @@ def main() -> None:
         books = finished_books(connection, key, overall)
         annual = annual_statistics(connection, key, overall, books)
         charts = {} if args.no_charts else draw_charts(annual, datetime.now(READING_TIMEZONE))
-        links = write_charts(args.output, charts)
-        write_text(args.output, render_markdown(books, overall, annual, links))
+        if args.only_if_changed:
+            share = overall.get("shareInfo") or {}
+            expected = share.get("finishReadingCount")
+            album_count = len(share.get("finishReadingAlbumIds") or [])
+            if expected != len(books) + album_count or not books or not annual:
+                raise RuntimeError("历史书单或统计数据不完整，停止自动更新。")
+            if any(not timestamp or title.startswith("书名暂不可用（") for title, _, timestamp in books):
+                raise RuntimeError("部分已读完书籍缺少书名或日期，停止自动更新。")
+            for stats in [overall, *annual.values()]:
+                if stats.get("totalReadTime") is None or stats.get("readDays") is None:
+                    raise RuntimeError("阅读统计缺少时长或天数，停止自动更新。")
+        save_report(args.output, books, overall, annual, charts, args.only_if_changed)
     except (RuntimeError, ValueError, OSError) as error:
         parser.exit(1, f"导出失败：{error}\n")
     finally:

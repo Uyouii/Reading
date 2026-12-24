@@ -99,7 +99,8 @@ def monthly_figure(statistics, now, title):
 def draw_charts(annual, now):
     available_fonts = {font.name for font in font_manager.fontManager.ttflist}
     chinese_font = next((font for font in (
-        "PingFang SC", "Hiragino Sans GB", "Songti SC", "Noto Sans CJK SC", "Microsoft YaHei"
+        "PingFang SC", "Hiragino Sans GB", "Songti SC", "Noto Sans CJK SC",
+        "Microsoft YaHei", "WenQuanYi Zen Hei"
     ) if font in available_fonts), None)
     titles = (("阅读时长（小时）", "读完书籍（本）", f"{now.year} 年每月阅读时长（小时）") if chinese_font
               else ("Reading time (hours)", "Books finished", f"{now.year} monthly reading time (hours)"))
