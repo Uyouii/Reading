@@ -431,8 +431,8 @@ z
    </g>
    <g id="patch_9">
     <path d="M 67.68 59.40006 
-L 221.131169 59.40006 
-L 221.131169 44.653091 
+L 222.605477 59.40006 
+L 222.605477 44.653091 
 L 67.68 44.653091 
 z
 " clip-path="url(#pcafbe4de78)" style="fill: #4a8f80"/>
@@ -523,13 +523,13 @@ z
     </g>
    </g>
    <g id="text_19">
-    <!-- 115.3 -->
-    <g style="fill: #17352f" transform="translate(226.131169 55.024622) scale(0.1 -0.1)">
+    <!-- 116.4 -->
+    <g style="fill: #17352f" transform="translate(227.605477 55.024622) scale(0.1 -0.1)">
      <use xlink:href="#WenQuanYiZenHei-32"/>
      <use xlink:href="#WenQuanYiZenHei-32" transform="translate(59.96875 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-36" transform="translate(119.9375 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-37" transform="translate(119.9375 0)"/>
      <use xlink:href="#WenQuanYiZenHei-2f" transform="translate(179.90625 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-34" transform="translate(209.890625 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-35" transform="translate(209.890625 0)"/>
     </g>
    </g>
    <g id="text_20">
@@ -1052,8 +1052,8 @@ z
    </g>
    <g id="patch_17">
     <path d="M 380.261333 59.40006 
-L 486.023412 59.40006 
-L 486.023412 44.653091 
+L 493.577846 59.40006 
+L 493.577846 44.653091 
 L 380.261333 44.653091 
 z
 " clip-path="url(#p19a35595f5)" style="fill: #b78449"/>
@@ -1132,10 +1132,10 @@ z
     </g>
    </g>
    <g id="text_32">
-    <!-- 14 -->
-    <g style="fill: #17352f" transform="translate(491.023412 55.024622) scale(0.1 -0.1)">
+    <!-- 15 -->
+    <g style="fill: #17352f" transform="translate(498.577846 55.024622) scale(0.1 -0.1)">
      <use xlink:href="#WenQuanYiZenHei-32"/>
-     <use xlink:href="#WenQuanYiZenHei-35" transform="translate(59.96875 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-36" transform="translate(59.96875 0)"/>
     </g>
    </g>
    <g id="text_33">
