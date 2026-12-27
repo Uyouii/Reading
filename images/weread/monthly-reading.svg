@@ -587,8 +587,8 @@ z
    <g id="patch_14">
     <path d="M 610.96428 190.08 
 L 639.42372 190.08 
-L 639.42372 78.082552 
-L 610.96428 78.082552 
+L 639.42372 76.768145 
+L 610.96428 76.768145 
 z
 " clip-path="url(#p90b7e016d7)" style="fill: #4a8f80"/>
    </g>
@@ -696,12 +696,12 @@ z
     </g>
    </g>
    <g id="text_29">
-    <!-- 15.1 -->
-    <g style="fill: #17352f" transform="translate(615.748922 72.280794) scale(0.09 -0.09)">
+    <!-- 15.2 -->
+    <g style="fill: #17352f" transform="translate(615.748922 70.966387) scale(0.09 -0.09)">
      <use xlink:href="#WenQuanYiZenHei-32"/>
      <use xlink:href="#WenQuanYiZenHei-36" transform="translate(59.96875 0)"/>
      <use xlink:href="#WenQuanYiZenHei-2f" transform="translate(119.9375 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-32" transform="translate(149.921875 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-33" transform="translate(149.921875 0)"/>
     </g>
    </g>
    <g id="text_30">
