@@ -103,14 +103,14 @@ L 649.728 190.08
     </g>
     <g id="ytick_2">
      <g id="line2d_4">
-      <path d="M 60.912 35.64 
-L 649.728 35.64 
+      <path d="M 60.912 104.772886 
+L 649.728 104.772886 
 " clip-path="url(#p90b7e016d7)" style="fill: none; stroke: #d9e7e1; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_5"/>
      <g id="text_3">
       <!-- 1 -->
-      <g style="fill: #526d65" transform="translate(47.915125 39.639023) scale(0.1 -0.1)">
+      <g style="fill: #526d65" transform="translate(47.915125 108.771909) scale(0.1 -0.1)">
        <use xlink:href="#WenQuanYiZenHei-32"/>
       </g>
      </g>
@@ -119,15 +119,51 @@ L 649.728 35.64
    <g id="patch_3">
     <path d="M 184.56336 190.08 
 L 526.07664 190.08 
-L 526.07664 190.08 
-L 184.56336 190.08 
+L 526.07664 65.531613 
+L 184.56336 65.531613 
 z
-" clip-path="url(#p90b7e016d7)" style="fill: #4a8f80"/>
+" clip-path="url(#p90b7e016d7)" style="fill: #17352f"/>
    </g>
    <g id="text_4">
-    <!-- 0 -->
-    <g style="fill: #17352f" transform="translate(352.621406 184.278242) scale(0.09 -0.09)">
-     <use xlink:href="#WenQuanYiZenHei-31"/>
+    <!-- 1.5 -->
+    <g style="fill: #17352f" transform="translate(348.573516 59.729855) scale(0.09 -0.09)">
+     <defs>
+      <path id="WenQuanYiZenHei-2f" d="M 1344 0 
+L 631 0 
+L 631 725 
+L 1344 725 
+L 1344 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="WenQuanYiZenHei-36" d="M 3531 1488 
+Q 3531 688 2913 250 
+Q 2456 -63 1844 -63 
+Q 1175 -63 706 350 
+Q 413 613 306 975 
+L 781 1131 
+Q 1000 538 1569 406 
+Q 1706 369 1856 369 
+Q 2550 369 2850 869 
+Q 3000 1131 3000 1494 
+Q 3000 2056 2581 2356 
+Q 2319 2538 1969 2538 
+Q 1400 2538 1031 2075 
+Q 981 2013 938 1938 
+L 500 2031 
+L 644 4388 
+L 3244 4388 
+L 3200 3919 
+L 1044 3919 
+L 950 2500 
+Q 1431 2975 2006 2975 
+Q 2713 2975 3163 2475 
+Q 3531 2063 3531 1488 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#WenQuanYiZenHei-32"/>
+     <use xlink:href="#WenQuanYiZenHei-2f" transform="translate(59.96875 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-36" transform="translate(89.953125 0)"/>
     </g>
    </g>
    <g id="text_5">
